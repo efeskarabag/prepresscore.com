@@ -66,6 +66,7 @@
 
             <nav class="main-nav" id="main-nav-menu">
                 <ul>
+                    <li><a href="#hero" class="nav-link" data-i18n="nav-home">Anasayfa</a></li>
                     <li><a href="#features" class="nav-link" data-i18n="nav-features">Özellikler</a></li>
                     <li><a href="#architecture" class="nav-link" data-i18n="nav-architecture">Mimari</a></li>
                     <li><a href="#contact" class="nav-link" data-i18n="nav-contact">İletişim</a></li>
@@ -631,11 +632,44 @@
 
         <!-- Download & Setup Section -->
         <section class="download-section" id="downloads">
-            <div class="container download-container">
-                <div class="download-info">
+            <div class="container">
+                <div class="download-intro">
                     <h2 class="section-title" data-i18n="dl-title">Kuruluma <span class="gradient-text">Başlayın</span></h2>
-                    <p class="section-subtitle" data-i18n="dl-subtitle">İş akışınıza dahil olmak için size atanan lisans anahtarını hazırlayın ve bilgisayarınıza uygun olan kurulum paketini indirin.</p>
-                    
+                    <p class="section-subtitle" data-i18n="dl-subtitle">Size atanan lisans anahtarını hazırlayın ve bilgisayarınıza uygun kurulum paketini indirip 1 dakikada başlayın.</p>
+                </div>
+
+                <div class="download-aligned-grid">
+                    <!-- Row 1 Left: 3-Step Setup -->
+                    <div class="quick-setup-steps">
+                        <h4 data-i18n="dl-steps-title">3 Adımda Hızlı Kurulum</h4>
+                        <ol>
+                            <li data-i18n="dl-step-1"><strong>1.</strong> Açık olan Adobe Illustrator pencerelerini tamamen kapatın.</li>
+                            <li data-i18n="dl-step-2"><strong>2.</strong> İndirdiğiniz kurulum paketini (.pkg veya .exe) çalıştırıp kurulumu tamamlayın.</li>
+                            <li data-i18n="dl-step-3"><strong>3.</strong> Illustrator'ı açıp <em>Pencere &gt; Uzantılar &gt; Prepress Core Hub</em> yolundan lisans anahtarınızı girin.</li>
+                        </ol>
+                    </div>
+
+                    <!-- Row 1 Right: macOS Download -->
+                    <div class="download-card featured">
+                        <div class="download-card-top">
+                            <div class="os-icon">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 17 2.94 12.45 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.1 16.67C20.08 16.74 19.67 18.11 18.71 19.5M15.97 4.17C16.63 3.37 17.07 2.28 16.95 1C16 1.04 14.9 1.6 14.24 2.38C13.68 3.04 13.19 4.14 13.34 5.39C14.39 5.47 15.4 4.88 15.97 4.17Z"/>
+                                </svg>
+                            </div>
+                            <div class="download-card-head">
+                                <h3 data-i18n="dl-card-mac-title">macOS İstemcisi</h3>
+                                <span class="card-meta" data-i18n="dl-card-mac-meta">Boyut: ~1.2 MB · PKG · v1.1.8</span>
+                            </div>
+                        </div>
+                        <p class="card-desc" data-i18n="dl-card-mac-desc">Intel &amp; Apple Silicon mimarileriyle tam uyumlu otomatik kurulum paketi (PKG).</p>
+                        <a href="/prepress-core-setup-mac-v1.1.8.pkg" download="prepress-core-setup-mac-v1.1.8.pkg" class="btn btn-primary btn-block" id="btn-dl-mac">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            <span data-i18n="dl-card-mac-btn">macOS için İndir</span>
+                        </a>
+                    </div>
+
+                    <!-- Row 2 Left: System Requirements -->
                     <div class="system-reqs">
                         <h4 data-i18n="dl-reqs-title">Sistem Gereksinimleri</h4>
                         <ul>
@@ -646,47 +680,19 @@
                         </ul>
                     </div>
 
-                    <div class="quick-setup-steps">
-                        <h4 data-i18n="dl-steps-title">3 Adımda Hızlı Kurulum</h4>
-                        <ol>
-                            <li data-i18n="dl-step-1"><strong>1.</strong> Açık olan Adobe Illustrator pencerelerini tamamen kapatın.</li>
-                            <li data-i18n="dl-step-2"><strong>2.</strong> İndirdiğiniz kurulum paketini (.pkg veya .exe) çalıştırıp kurulumu tamamlayın.</li>
-                            <li data-i18n="dl-step-3"><strong>3.</strong> Illustrator'ı açıp <em>Pencere &gt; Uzantılar &gt; Prepress Core Hub</em> yolundan lisans anahtarınızı girin.</li>
-                        </ol>
-                    </div>
-                </div>
-
-                <!-- Download Card Actions -->
-                <div class="download-cards">
-                    <!-- macOS Download (Primary) -->
+                    <!-- Row 2 Right: Windows Download -->
                     <div class="download-card">
-                        <div class="os-icon">
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 17 2.94 12.45 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.1 16.67C20.08 16.74 19.67 18.11 18.71 19.5M15.97 4.17C16.63 3.37 17.07 2.28 16.95 1C16 1.04 14.9 1.6 14.24 2.38C13.68 3.04 13.19 4.14 13.34 5.39C14.39 5.47 15.4 4.88 15.97 4.17Z"/>
-                            </svg>
+                        <div class="download-card-top">
+                            <div class="os-icon">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
+                            </div>
+                            <div class="download-card-head">
+                                <h3 data-i18n="dl-card-win-title">Windows İstemcisi</h3>
+                                <span class="card-meta" data-i18n="dl-card-win-meta">Boyut: ~2.5 MB · EXE · v1.1.8</span>
+                            </div>
                         </div>
-                        <div class="download-card-body">
-                            <h3 data-i18n="dl-card-mac-title">macOS İstemcisi</h3>
-                            <p class="card-desc" data-i18n="dl-card-mac-desc">Intel &amp; Apple Silicon mimarileriyle tam uyumlu otomatik kurulum paketi (PKG).</p>
-                            <span class="card-meta" data-i18n="dl-card-mac-meta">Boyut: ~1.2 MB · PKG</span>
-                        </div>
-                        <a href="/prepress-core-setup-mac-v1.1.8.pkg" download="prepress-core-setup-mac-v1.1.8.pkg" class="btn btn-primary" id="btn-dl-mac">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                            <span data-i18n="dl-card-mac-btn">macOS için İndir</span>
-                        </a>
-                    </div>
-
-                    <!-- Windows Download -->
-                    <div class="download-card">
-                        <div class="os-icon">
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
-                        </div>
-                        <div class="download-card-body">
-                            <h3 data-i18n="dl-card-win-title">Windows İstemcisi</h3>
-                            <p class="card-desc" data-i18n="dl-card-win-desc">Windows 10 / 11 (64-bit) için otomatik kurulum sihirbazı (EXE).</p>
-                            <span class="card-meta" data-i18n="dl-card-win-meta">Boyut: ~2.5 MB · EXE</span>
-                        </div>
-                        <a href="/prepress-core-setup-win-v1.1.8.exe" download="prepress-core-setup-win-v1.1.8.exe" class="btn btn-primary" id="btn-dl-win">
+                        <p class="card-desc" data-i18n="dl-card-win-desc">Windows 10 / 11 (64-bit) için otomatik kurulum sihirbazı (EXE).</p>
+                        <a href="/prepress-core-setup-win-v1.1.8.exe" download="prepress-core-setup-win-v1.1.8.exe" class="btn btn-primary btn-block" id="btn-dl-win">
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                             <span data-i18n="dl-card-win-btn">Windows için İndir</span>
                         </a>
