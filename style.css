@@ -3630,5 +3630,48 @@ input:checked + .switch.mini .slider:before {
     margin: 0;
 }
 
+/* Quick Setup 3-Step Guide */
+.quick-setup-steps {
+    margin-top: 20px;
+    padding: 18px 20px;
+    background: rgba(14, 165, 233, 0.06);
+    border: 1px solid rgba(14, 165, 233, 0.22);
+    border-radius: 12px;
+}
+
+.quick-setup-steps h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.quick-setup-steps ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.quick-setup-steps li {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.quick-setup-steps li strong {
+    color: #38bdf8;
+    margin-right: 4px;
+}
+
+.quick-setup-steps li em {
+    font-style: normal;
+    color: #e2e8f0;
+    font-weight: 600;
+}
+
+
 
 
